@@ -153,6 +153,8 @@
 	<string name="description6">Směs pikantních slov</string>
 	<string name="name7">Vaše vlastní slova</string>
 	<string name="description7">Slova, která jste vytvořili! Spravovat je můžete v nastavení balíčku slov</string>
+	<string name="name8">Zeměpis</string>
+	<string name="description8">Státy, hlavní města, města, řeky, hory a další</string>
 	<string-array name="words1" tools:ignore="InconsistentArrays">
 		<item>první</item>
 		<item>další</item>
@@ -34227,5 +34229,661 @@
 		<item>silikony</item>
 		<item>králíci</item>
 		<item>feromony</item>
+	</string-array>
+	<string-array name="words8" tools:ignore="InconsistentArrays">
+		<item>Andorra</item>
+		<item>Andorra la Vella</item>
+		<item>Spojené arabské emiráty</item>
+		<item>Abú Zabí</item>
+		<item>Afghánistán</item>
+		<item>Kábul</item>
+		<item>Antigua a Barbuda</item>
+		<item>St. John\'s</item>
+		<item>Albánie</item>
+		<item>Tirana</item>
+		<item>Arménie</item>
+		<item>Jerevan</item>
+		<item>Angola</item>
+		<item>Luanda</item>
+		<item>Argentina</item>
+		<item>Buenos Aires</item>
+		<item>Rakousko</item>
+		<item>Vídeň</item>
+		<item>Austrálie</item>
+		<item>Canberra</item>
+		<item>Ázerbájdžán</item>
+		<item>Baku</item>
+		<item>Bosna a Hercegovina</item>
+		<item>Sarajevo</item>
+		<item>Barbados</item>
+		<item>Bridgetown</item>
+		<item>Bangladéš</item>
+		<item>Dháka</item>
+		<item>Belgie</item>
+		<item>Brusel</item>
+		<item>Burkina Faso</item>
+		<item>Ouagadougou</item>
+		<item>Bulharsko</item>
+		<item>Sofie</item>
+		<item>Bahrajn</item>
+		<item>Manáma</item>
+		<item>Burundi</item>
+		<item>Gitega</item>
+		<item>Benin</item>
+		<item>Porto Novo</item>
+		<item>Brunej</item>
+		<item>Bandar Seri Begawan</item>
+		<item>Bolívie</item>
+		<item>Sucre</item>
+		<item>Brazílie</item>
+		<item>Brasília</item>
+		<item>Bahamy</item>
+		<item>Nassau</item>
+		<item>Bhútán</item>
+		<item>Thimphu</item>
+		<item>Botswana</item>
+		<item>Gaborone</item>
+		<item>Bělorusko</item>
+		<item>Minsk</item>
+		<item>Belize</item>
+		<item>Belmopan</item>
+		<item>Kanada</item>
+		<item>Ottawa</item>
+		<item>Konžská demokratická republika</item>
+		<item>Kinshasa</item>
+		<item>Středoafrická republika</item>
+		<item>Bangui</item>
+		<item>Konžská republika</item>
+		<item>Brazzaville</item>
+		<item>Švýcarsko</item>
+		<item>Bern</item>
+		<item>Pobřeží slonoviny</item>
+		<item>Yamoussoukro</item>
+		<item>Chile</item>
+		<item>Santiago de Chile</item>
+		<item>Kamerun</item>
+		<item>Yaoundé</item>
+		<item>Čína</item>
+		<item>Peking</item>
+		<item>Kolumbie</item>
+		<item>Bogota</item>
+		<item>Kostarika</item>
+		<item>San José</item>
+		<item>Kuba</item>
+		<item>Havana</item>
+		<item>Kapverdy</item>
+		<item>Praia</item>
+		<item>Kypr</item>
+		<item>Nikósie</item>
+		<item>Česko</item>
+		<item>Praha</item>
+		<item>Německo</item>
+		<item>Berlín</item>
+		<item>Džibutsko</item>
+		<item>Džibuti</item>
+		<item>Dánsko</item>
+		<item>Kodaň</item>
+		<item>Dominika</item>
+		<item>Roseau</item>
+		<item>Dominikánská republika</item>
+		<item>Santo Domingo</item>
+		<item>Alžírsko</item>
+		<item>Alžír</item>
+		<item>Ekvádor</item>
+		<item>Quito</item>
+		<item>Estonsko</item>
+		<item>Tallinn</item>
+		<item>Egypt</item>
+		<item>Káhira</item>
+		<item>Eritrea</item>
+		<item>Asmara</item>
+		<item>Španělsko</item>
+		<item>Madrid</item>
+		<item>Etiopie</item>
+		<item>Addis Abeba</item>
+		<item>Finsko</item>
+		<item>Helsinky</item>
+		<item>Fidži</item>
+		<item>Suva</item>
+		<item>Mikronésie</item>
+		<item>Palikir</item>
+		<item>Francie</item>
+		<item>Paříž</item>
+		<item>Gabon</item>
+		<item>Libreville</item>
+		<item>Spojené království</item>
+		<item>Londýn</item>
+		<item>Grenada</item>
+		<item>St. George\'s</item>
+		<item>Gruzie</item>
+		<item>Georgie</item>
+		<item>Tbilisi</item>
+		<item>Ghana</item>
+		<item>Akkra</item>
+		<item>Gambie</item>
+		<item>Banjul</item>
+		<item>Guinea</item>
+		<item>Konakry</item>
+		<item>Rovníková Guinea</item>
+		<item>Ciudad de la Paz</item>
+		<item>Řecko</item>
+		<item>Athény</item>
+		<item>Guatemala</item>
+		<item>Ciudad de Guatemala</item>
+		<item>Guinea-Bissau</item>
+		<item>Bissau</item>
+		<item>Guyana</item>
+		<item>Georgetown</item>
+		<item>Honduras</item>
+		<item>Tegucigalpa</item>
+		<item>Chorvatsko</item>
+		<item>Záhřeb</item>
+		<item>Haiti</item>
+		<item>Port-au-Prince</item>
+		<item>Maďarsko</item>
+		<item>Budapešť</item>
+		<item>Indonésie</item>
+		<item>Jakarta</item>
+		<item>Irsko</item>
+		<item>Dublin</item>
+		<item>Izrael</item>
+		<item>Jeruzalém</item>
+		<item>Indie</item>
+		<item>Dillí</item>
+		<item>Irák</item>
+		<item>Bagdád</item>
+		<item>Írán</item>
+		<item>Teherán</item>
+		<item>Island</item>
+		<item>Reykjavík</item>
+		<item>Itálie</item>
+		<item>Řím</item>
+		<item>Jamajka</item>
+		<item>Kingston</item>
+		<item>Jordánsko</item>
+		<item>Jordán</item>
+		<item>Ammán</item>
+		<item>Japonsko</item>
+		<item>Tokio</item>
+		<item>Keňa</item>
+		<item>Nairobi</item>
+		<item>Kyrgyzstán</item>
+		<item>Biškek</item>
+		<item>Kambodža</item>
+		<item>Phnompenh</item>
+		<item>Kiribati</item>
+		<item>Tarawa</item>
+		<item>Komory</item>
+		<item>Moroni</item>
+		<item>Svatý Kryštof a Nevis</item>
+		<item>Basseterre</item>
+		<item>Severní Korea</item>
+		<item>Pchjongjang</item>
+		<item>Jižní Korea</item>
+		<item>Soul</item>
+		<item>Kuvajt</item>
+		<item>Kazachstán</item>
+		<item>Astana</item>
+		<item>Laos</item>
+		<item>Vientiane</item>
+		<item>Libanon</item>
+		<item>Bejrút</item>
+		<item>Svatá Lucie</item>
+		<item>Castries</item>
+		<item>Lichtenštejnsko</item>
+		<item>Vaduz</item>
+		<item>Srí Lanka</item>
+		<item>Kolombo</item>
+		<item>Libérie</item>
+		<item>Monrovia</item>
+		<item>Lesotho</item>
+		<item>Maseru</item>
+		<item>Litva</item>
+		<item>Vilnius</item>
+		<item>Lucembursko</item>
+		<item>Lucemburk</item>
+		<item>Lotyšsko</item>
+		<item>Riga</item>
+		<item>Libye</item>
+		<item>Tripolis</item>
+		<item>Maroko</item>
+		<item>Rabat</item>
+		<item>Monako</item>
+		<item>Moldavsko</item>
+		<item>Kišiněv</item>
+		<item>Černá Hora</item>
+		<item>Podgorica</item>
+		<item>Madagaskar</item>
+		<item>Antananarivo</item>
+		<item>Marshallovy ostrovy</item>
+		<item>Majuro</item>
+		<item>Severní Makedonie</item>
+		<item>Skopje</item>
+		<item>Mali</item>
+		<item>Bamako</item>
+		<item>Myanmar</item>
+		<item>Neipyijto</item>
+		<item>Mongolsko</item>
+		<item>Ulánbátar</item>
+		<item>Mauritánie</item>
+		<item>Nuakšott</item>
+		<item>Malta</item>
+		<item>Valletta</item>
+		<item>Mauricius</item>
+		<item>Port Louis</item>
+		<item>Maledivy</item>
+		<item>Male</item>
+		<item>Malawi</item>
+		<item>Lilongwe</item>
+		<item>Mexiko</item>
+		<item>Ciudad de México</item>
+		<item>Malajsie</item>
+		<item>Kuala Lumpur</item>
+		<item>Mosambik</item>
+		<item>Maputo</item>
+		<item>Namibie</item>
+		<item>Windhoek</item>
+		<item>Niger</item>
+		<item>Niamey</item>
+		<item>Nigérie</item>
+		<item>Abuja</item>
+		<item>Nikaragua</item>
+		<item>Managua</item>
+		<item>Nizozemsko</item>
+		<item>Amsterdam</item>
+		<item>Norsko</item>
+		<item>Oslo</item>
+		<item>Nepál</item>
+		<item>Káthmándú</item>
+		<item>Nauru</item>
+		<item>Yaren</item>
+		<item>Nový Zéland</item>
+		<item>Wellington</item>
+		<item>Omán</item>
+		<item>Maskat</item>
+		<item>Panama</item>
+		<item>Peru</item>
+		<item>Lima</item>
+		<item>Papua Nová Guinea</item>
+		<item>Port Moresby</item>
+		<item>Filipíny</item>
+		<item>Manila</item>
+		<item>Pákistán</item>
+		<item>Islámábád</item>
+		<item>Polsko</item>
+		<item>Varšava</item>
+		<item>Portugalsko</item>
+		<item>Lisabon</item>
+		<item>Palau</item>
+		<item>Melekeok</item>
+		<item>Paraguay</item>
+		<item>Asunción</item>
+		<item>Katar</item>
+		<item>Dauhá</item>
+		<item>Rumunsko</item>
+		<item>Bukurešť</item>
+		<item>Srbsko</item>
+		<item>Bělehrad</item>
+		<item>Rusko</item>
+		<item>Moskva</item>
+		<item>Rwanda</item>
+		<item>Kigali</item>
+		<item>Saúdská Arábie</item>
+		<item>Rijád</item>
+		<item>Šalomounovy ostrovy</item>
+		<item>Honiara</item>
+		<item>Seychely</item>
+		<item>Victoria</item>
+		<item>Súdán</item>
+		<item>Chartúm</item>
+		<item>Jižní Súdán</item>
+		<item>Džuba</item>
+		<item>Švédsko</item>
+		<item>Stockholm</item>
+		<item>Singapur</item>
+		<item>Slovinsko</item>
+		<item>Lublaň</item>
+		<item>Slovensko</item>
+		<item>Bratislava</item>
+		<item>Sierra Leone</item>
+		<item>Freetown</item>
+		<item>San Marino</item>
+		<item>Senegal</item>
+		<item>Dakar</item>
+		<item>Somálsko</item>
+		<item>Mogadišo</item>
+		<item>Surinam</item>
+		<item>Paramaribo</item>
+		<item>Svatý Tomáš a Princův ostrov</item>
+		<item>São Tomé</item>
+		<item>Salvador</item>
+		<item>San Salvador</item>
+		<item>Sýrie</item>
+		<item>Damašek</item>
+		<item>Svazijsko</item>
+		<item>Mbabane</item>
+		<item>Čad</item>
+		<item>N\'Djamena</item>
+		<item>Togo</item>
+		<item>Lomé</item>
+		<item>Thajsko</item>
+		<item>Bangkok</item>
+		<item>Tádžikistán</item>
+		<item>Dušanbe</item>
+		<item>Východní Timor</item>
+		<item>Dili</item>
+		<item>Turkmenistán</item>
+		<item>Ašchabad</item>
+		<item>Tunisko</item>
+		<item>Tunis</item>
+		<item>Tonga</item>
+		<item>Nuku\'alofa</item>
+		<item>Turecko</item>
+		<item>Ankara</item>
+		<item>Trinidad a Tobago</item>
+		<item>Port of Spain</item>
+		<item>Tuvalu</item>
+		<item>Funafuti</item>
+		<item>Tanzanie</item>
+		<item>Dodoma</item>
+		<item>Ukrajina</item>
+		<item>Kyjev</item>
+		<item>Uganda</item>
+		<item>Kampala</item>
+		<item>Spojené státy americké</item>
+		<item>Washington</item>
+		<item>Uruguay</item>
+		<item>Montevideo</item>
+		<item>Uzbekistán</item>
+		<item>Taškent</item>
+		<item>Svatý Vincenc a Grenadiny</item>
+		<item>Kingstown</item>
+		<item>Venezuela</item>
+		<item>Caracas</item>
+		<item>Vietnam</item>
+		<item>Hanoj</item>
+		<item>Vanuatu</item>
+		<item>Port Vila</item>
+		<item>Samoa</item>
+		<item>Apia</item>
+		<item>Jemen</item>
+		<item>Saná</item>
+		<item>Jihoafrická republika</item>
+		<item>Pretorie</item>
+		<item>Zambie</item>
+		<item>Lusaka</item>
+		<item>Zimbabwe</item>
+		<item>Harare</item>
+		<item>Šanghaj</item>
+		<item>Šen-čen</item>
+		<item>Kanton</item>
+		<item>Istanbul</item>
+		<item>Lagos</item>
+		<item>Ho Či Minovo Město</item>
+		<item>Čcheng-tu</item>
+		<item>Láhaur</item>
+		<item>Bombaj</item>
+		<item>São Paulo</item>
+		<item>Karáčí</item>
+		<item>Tchien-ťin</item>
+		<item>Wu-chan</item>
+		<item>Tung-kuan</item>
+		<item>Si-an</item>
+		<item>Johannesburg</item>
+		<item>Nanking</item>
+		<item>Chang-čou</item>
+		<item>Fo-šan</item>
+		<item>New York</item>
+		<item>Bengalúru</item>
+		<item>Tchaj-pej</item>
+		<item>Čchung-čching</item>
+		<item>Hong Kong Stock Exchange</item>
+		<item>Wu-čung</item>
+		<item>Čching-tao</item>
+		<item>Šen-jang</item>
+		<item>Hajdarábád</item>
+		<item>Rio de Janeiro</item>
+		<item>Su-čou</item>
+		<item>Pchu-si</item>
+		<item>Ahmadábád</item>
+		<item>Abidžan</item>
+		<item>Pchu-tung</item>
+		<item>Sydney</item>
+		<item>Melbourne</item>
+		<item>Dar es Salaam</item>
+		<item>Petrohrad</item>
+		<item>Alexandrie</item>
+		<item>Charbin</item>
+		<item>Che-fej</item>
+		<item>Ta-lien</item>
+		<item>Kano</item>
+		<item>Kapské Město</item>
+		<item>Péšávar</item>
+		<item>Čchang-čchun</item>
+		<item>Džidda</item>
+		<item>Čennaí</item>
+		<item>Kalkata</item>
+		<item>Sia-men</item>
+		<item>Súrat</item>
+		<item>Rangún</item>
+		<item>Pao-an</item>
+		<item>Wu-si</item>
+		<item>Gíza</item>
+		<item>Ťi-nan</item>
+		<item>Tchaj-jüan</item>
+		<item>Čeng-čou</item>
+		<item>Nová Tchaj-pej</item>
+		<item>Nová teritoria</item>
+		<item>Š’-ťia-čuang</item>
+		<item>Čitágáon</item>
+		<item>Kchun-ming</item>
+		<item>Čung-šan</item>
+		<item>Nan-ning</item>
+		<item>Šan-tchou</item>
+		<item>Los Angeles</item>
+		<item>Faisalabad</item>
+		<item>Dubaj</item>
+		<item>Jokohama</item>
+		<item>Fu-čou</item>
+		<item>Ning-po</item>
+		<item>Casablanca</item>
+		<item>Ibadan</item>
+		<item>Pchu-jang</item>
+		<item>Š\'-jen</item>
+		<item>Tchang-šan</item>
+		<item>Rávalpindí</item>
+		<item>Lü-liang</item>
+		<item>Durban</item>
+		<item>Čchang-čou</item>
+		<item>Pusan</item>
+		<item>C\'-po</item>
+		<item>Puné</item>
+		<item>Bursa</item>
+		<item>Čchang-ša</item>
+		<item>Quezon City</item>
+		<item>Džajpur</item>
+		<item>Kuej-jang</item>
+		<item>Urumči</item>
+		<item>Surabaja</item>
+		<item>Inčchon</item>
+		<item>Lan-čou</item>
+		<item>Smyrna</item>
+		<item>Chuej-čou</item>
+		<item>Chaj-kchou</item>
+		<item>Tchaj-čung</item>
+		<item>Kánpur</item>
+		<item>Toronto</item>
+		<item>Brisbane</item>
+		<item>Ósaka</item>
+		<item>Lin-i</item>
+		<item>Pao-ting</item>
+		<item>Kao-siung</item>
+		<item>Brooklyn</item>
+		<item>Guayaquil</item>
+		<item>Belo Horizonte</item>
+		<item>Min-chang</item>
+		<item>Pa-čung</item>
+		<item>Gazipur</item>
+		<item>Chicago</item>
+		<item>Wen-čou</item>
+		<item>Bekasi</item>
+		<item>Haiphong</item>
+		<item>Jün-fu</item>
+		<item>Nová Bombaj</item>
+		<item>Kumasi</item>
+		<item>Bandung</item>
+		<item>Gudžranvala</item>
+		<item>Chuaj-an</item>
+		<item>Medan</item>
+		<item>Lakhnaú</item>
+		<item>Nágpur</item>
+		<item>Fortaleza</item>
+		<item>Cali</item>
+		<item>Perth</item>
+		<item>Tegu</item>
+		<item>Nan-čchang</item>
+		<item>Chöch chot</item>
+		<item>Nagoja</item>
+		<item>Queens</item>
+		<item>Houston</item>
+		<item>Mašhad</item>
+		<item>Šao-sing</item>
+		<item>Nan-tchung</item>
+		<item>Pao-šan</item>
+		<item>Kau-lung</item>
+		<item>Jen-tchaj</item>
+		<item>Gaziantep</item>
+		<item>Lubumbashi</item>
+		<item>Manaus</item>
+		<item>Ču-chaj</item>
+		<item>Multán</item>
+		<item>Depok</item>
+		<item>Pao-tchou</item>
+		<item>Kójambatúr</item>
+		<item>Čching-jang</item>
+		<item>Port Harcourt</item>
+		<item>Córdoba</item>
+		<item>Mbuji-Mayi</item>
+		<item>Aleppo</item>
+		<item>Kchun-šan</item>
+		<item>Mount Everest</item>
+		<item>K2</item>
+		<item>Fudži</item>
+		<item>Kilimandžáro</item>
+		<item>Mont Blanc</item>
+		<item>Stolová hora</item>
+		<item>Elbrus</item>
+		<item>Olymp</item>
+		<item>Nil</item>
+		<item>Amazonka</item>
+		<item>Jang-c\'-ťiang</item>
+		<item>Mississippi</item>
+		<item>Ganga</item>
+		<item>Dunaj</item>
+		<item>Temže</item>
+		<item>Volha</item>
+		<item>Rýn</item>
+		<item>Kongo</item>
+		<item>Žlutá řeka</item>
+		<item>Colorado</item>
+		<item>Indus</item>
+		<item>Tigris</item>
+		<item>Eufrat</item>
+		<item>Seina</item>
+		<item>Zambezi</item>
+		<item>Rio Grande</item>
+		<item>Brahmaputra</item>
+		<item>Pád</item>
+		<item>Sáva</item>
+		<item>Dráva</item>
+		<item>Hudson</item>
+		<item>Amur</item>
+		<item>Dněpr</item>
+		<item>Bali</item>
+		<item>Sardinie</item>
+		<item>Sicílie</item>
+		<item>Kréta</item>
+		<item>Maui</item>
+		<item>Hvar</item>
+		<item>Mallorca</item>
+		<item>Galapágy</item>
+		<item>Evropa</item>
+		<item>Asie</item>
+		<item>Afrika</item>
+		<item>Antarktida</item>
+		<item>Severní Amerika</item>
+		<item>Jižní Amerika</item>
+		<item>Sahara</item>
+		<item>Gobi</item>
+		<item>Atacama</item>
+		<item>Středozemní moře</item>
+		<item>Černé moře</item>
+		<item>Mrtvé moře</item>
+		<item>Rudé moře</item>
+		<item>Baltské moře</item>
+		<item>Loch Ness</item>
+		<item>Grand Canyon</item>
+		<item>Velký bariérový útes</item>
+		<item>Viktoriiny vodopády</item>
+		<item>Niagarské vodopády</item>
+		<item>Vesuv</item>
+		<item>Etna</item>
+		<item>Krakatoa</item>
+		<item>Sibiř</item>
+		<item>Balkán</item>
+		<item>Aljaška</item>
+		<item>Kalifornie</item>
+		<item>Bavorsko</item>
+		<item>Toskánsko</item>
+		<item>Grónsko</item>
+		<item>Havaj</item>
+		<item>Tasmánie</item>
+		<item>Korsika</item>
+		<item>Suezský průplav</item>
+		<item>Panamský průplav</item>
+		<item>Bospor</item>
+		<item>Gibraltarský průliv</item>
+		<item>Alabama</item>
+		<item>Arizona</item>
+		<item>Arkansas</item>
+		<item>Connecticut</item>
+		<item>Delaware</item>
+		<item>Florida</item>
+		<item>Idaho</item>
+		<item>Illinois</item>
+		<item>Indiana</item>
+		<item>Iowa</item>
+		<item>Kansas</item>
+		<item>Kentucky</item>
+		<item>Louisiana</item>
+		<item>Maine</item>
+		<item>Maryland</item>
+		<item>Massachusetts</item>
+		<item>Michigan</item>
+		<item>Minnesota</item>
+		<item>Missouri</item>
+		<item>Montana</item>
+		<item>Nebraska</item>
+		<item>Nevada</item>
+		<item>New Hampshire</item>
+		<item>New Jersey</item>
+		<item>Nové Mexiko</item>
+		<item>Severní Karolína</item>
+		<item>Severní Dakota</item>
+		<item>Ohio</item>
+		<item>Oklahoma</item>
+		<item>Oregon</item>
+		<item>Pensylvánie</item>
+		<item>Rhode Island</item>
+		<item>Jižní Karolína</item>
+		<item>Jižní Dakota</item>
+		<item>Tennessee</item>
+		<item>Texas</item>
+		<item>Utah</item>
+		<item>Vermont</item>
+		<item>Virginie</item>
+		<item>Západní Virginie</item>
+		<item>Wisconsin</item>
+		<item>Wyoming</item>
 	</string-array>
 </resources>

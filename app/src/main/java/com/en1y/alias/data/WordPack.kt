@@ -12,6 +12,7 @@ enum class WordPack(private val titleId: Int, private val descriptionId: Int, pr
     Pack4(R.string.name4, R.string.description4, R.array.words4, R.array.forms4),
     Pack5(R.string.name5, R.string.description5, R.array.words5, R.array.forms5),
     Pack6(R.string.name6, R.string.description6, R.array.words6, R.array.forms6),
+    Pack8(R.string.name8, R.string.description8, R.array.words8, 0),
     Pack7(R.string.name7, R.string.description7, 0, 0) {
         override fun words(res: Resources, forms: Boolean): List<String> = CustomWordPack.words
     };
@@ -19,5 +20,5 @@ enum class WordPack(private val titleId: Int, private val descriptionId: Int, pr
     val title: String @Composable get() = stringResource(titleId)
     val description: String @Composable get() = stringResource(descriptionId)
     open fun words(res: Resources, forms: Boolean) =
-        res.getStringArray(wordsId).asList() + if (forms) res.getStringArray(formsId).asList() else emptyList()
+        res.getStringArray(wordsId).asList() + if (forms && formsId != 0) res.getStringArray(formsId).asList() else emptyList()
 }

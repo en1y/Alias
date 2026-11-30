@@ -153,6 +153,8 @@
 	<string name="description6">Пікантна суміш слів</string>
 	<string name="name7">Ваші слова</string>
 	<string name="description7">Слова, які ви створили! Керувати ними можна в налаштуваннях набору слів</string>
+	<string name="name8">Географія</string>
+	<string name="description8">Країни, столиці, міста, річки, гори та багато іншого</string>
 	<string-array name="words1" tools:ignore="InconsistentArrays">
 		<item>час</item>
 		<item>можна</item>
@@ -33356,5 +33358,657 @@
 		<item>соски</item>
 		<item>феромони</item>
 		<item>нудисти</item>
+	</string-array>
+	<string-array name="words8" tools:ignore="InconsistentArrays">
+		<item>Андорра</item>
+		<item>Андорра-ла-Велья</item>
+		<item>Об\'єднані Арабські Емірати</item>
+		<item>Абу-Дабі</item>
+		<item>Афганістан</item>
+		<item>Кабул</item>
+		<item>Антигуа і Барбуда</item>
+		<item>Сент-Джонс</item>
+		<item>Албанія</item>
+		<item>Тирана</item>
+		<item>Вірменія</item>
+		<item>Єреван</item>
+		<item>Ангола</item>
+		<item>Луанда</item>
+		<item>Аргентина</item>
+		<item>Буенос-Айрес</item>
+		<item>Австрія</item>
+		<item>Відень</item>
+		<item>Австралія</item>
+		<item>Канберра</item>
+		<item>Азербайджан</item>
+		<item>Баку</item>
+		<item>Боснія і Герцеговина</item>
+		<item>Сараєво</item>
+		<item>Барбадос</item>
+		<item>Бриджтаун</item>
+		<item>Бангладеш</item>
+		<item>Дакка</item>
+		<item>Бельгія</item>
+		<item>Брюссель</item>
+		<item>Буркіна-Фасо</item>
+		<item>Уагадугу</item>
+		<item>Болгарія</item>
+		<item>Софія</item>
+		<item>Бахрейн</item>
+		<item>Манама</item>
+		<item>Бурунді</item>
+		<item>Гітега</item>
+		<item>Бенін</item>
+		<item>Порто-Ново</item>
+		<item>Бруней</item>
+		<item>Бандар Сері Беґаван</item>
+		<item>Болівія</item>
+		<item>Сукре</item>
+		<item>Бразилія</item>
+		<item>Багамські Острови</item>
+		<item>Нассау</item>
+		<item>Бутан</item>
+		<item>Тхімпху</item>
+		<item>Ботсвана</item>
+		<item>Габороне</item>
+		<item>Білорусь</item>
+		<item>Мінськ</item>
+		<item>Беліз</item>
+		<item>Бельмопан</item>
+		<item>Канада</item>
+		<item>Оттава</item>
+		<item>Демократична Республіка Конго</item>
+		<item>Кіншаса</item>
+		<item>Центральноафриканська Республіка</item>
+		<item>Бангі</item>
+		<item>Республіка Конго</item>
+		<item>Браззавіль</item>
+		<item>Швейцарія</item>
+		<item>Берн</item>
+		<item>Кот-д\'Івуар</item>
+		<item>Ямусукро</item>
+		<item>Чилі</item>
+		<item>Сантьяго</item>
+		<item>Камерун</item>
+		<item>Яунде</item>
+		<item>Китай</item>
+		<item>Пекін</item>
+		<item>Колумбія</item>
+		<item>Богота</item>
+		<item>Коста-Рика</item>
+		<item>Сан-Хосе</item>
+		<item>Куба</item>
+		<item>Гавана</item>
+		<item>Кабо-Верде</item>
+		<item>Прая</item>
+		<item>Кіпр</item>
+		<item>Нікосія</item>
+		<item>Чехія</item>
+		<item>Прага</item>
+		<item>Німеччина</item>
+		<item>Берлін</item>
+		<item>Джибуті</item>
+		<item>Данія</item>
+		<item>Копенгаген</item>
+		<item>Домініка</item>
+		<item>Розо</item>
+		<item>Домініканська Республіка</item>
+		<item>Санто-Домінго</item>
+		<item>Алжир</item>
+		<item>Еквадор</item>
+		<item>Кіто</item>
+		<item>Естонія</item>
+		<item>Таллінн</item>
+		<item>Єгипет</item>
+		<item>Каїр</item>
+		<item>Еритрея</item>
+		<item>Асмера</item>
+		<item>Іспанія</item>
+		<item>Мадрид</item>
+		<item>Ефіопія</item>
+		<item>Аддис-Абеба</item>
+		<item>Фінляндія</item>
+		<item>Гельсінкі</item>
+		<item>Фіджі</item>
+		<item>Сува</item>
+		<item>Федеративні Штати Мікронезії</item>
+		<item>Палікір</item>
+		<item>Франція</item>
+		<item>Париж</item>
+		<item>Габон</item>
+		<item>Лібревіль</item>
+		<item>Сполучене Королівство</item>
+		<item>Лондон</item>
+		<item>Гренада</item>
+		<item>Сент-Джорджес</item>
+		<item>Грузія</item>
+		<item>Джорджія</item>
+		<item>Тбілісі</item>
+		<item>Гана</item>
+		<item>Аккра</item>
+		<item>Гамбія</item>
+		<item>Банжул</item>
+		<item>Гвінея</item>
+		<item>Конакрі</item>
+		<item>Екваторіальна Гвінея</item>
+		<item>Сьюдад-де-ла-Пас</item>
+		<item>Греція</item>
+		<item>Афіни</item>
+		<item>Гватемала</item>
+		<item>Гвінея-Бісау</item>
+		<item>Бісау</item>
+		<item>Гаяна</item>
+		<item>Джорджтаун</item>
+		<item>Гондурас</item>
+		<item>Тегусігальпа</item>
+		<item>Хорватія</item>
+		<item>Загреб</item>
+		<item>Гаїті</item>
+		<item>Порт-о-Пренс</item>
+		<item>Угорщина</item>
+		<item>Будапешт</item>
+		<item>Індонезія</item>
+		<item>Джакарта</item>
+		<item>Ірландія</item>
+		<item>Дублін</item>
+		<item>Ізраїль</item>
+		<item>Єрусалим</item>
+		<item>Індія</item>
+		<item>Делі</item>
+		<item>Ірак</item>
+		<item>Багдад</item>
+		<item>Іран</item>
+		<item>Тегеран</item>
+		<item>Ісландія</item>
+		<item>Рейк\'явік</item>
+		<item>Італія</item>
+		<item>Рим</item>
+		<item>Ямайка</item>
+		<item>Кінгстон</item>
+		<item>Йорданія</item>
+		<item>Йордан</item>
+		<item>Амман</item>
+		<item>Японія</item>
+		<item>Токіо</item>
+		<item>Кенія</item>
+		<item>Найробі</item>
+		<item>Киргизстан</item>
+		<item>Бішкек</item>
+		<item>Камбоджа</item>
+		<item>Пномпень</item>
+		<item>Кірибаті</item>
+		<item>Тарава</item>
+		<item>Коморські Острови</item>
+		<item>Мороні</item>
+		<item>Сент-Кіттс і Невіс</item>
+		<item>Бастер</item>
+		<item>Північна Корея</item>
+		<item>Пхеньян</item>
+		<item>Південна Корея</item>
+		<item>Сеул</item>
+		<item>Кувейт</item>
+		<item>Ель-Кувейт</item>
+		<item>Казахстан</item>
+		<item>Астана</item>
+		<item>Лаос</item>
+		<item>В\'єнтьян</item>
+		<item>Ліван</item>
+		<item>Бейрут</item>
+		<item>Сент-Люсія</item>
+		<item>Кастрі</item>
+		<item>Ліхтенштейн</item>
+		<item>Вадуц</item>
+		<item>Шрі-Ланка</item>
+		<item>Коломбо</item>
+		<item>Ліберія</item>
+		<item>Монровія</item>
+		<item>Лесото</item>
+		<item>Масеру</item>
+		<item>Литва</item>
+		<item>Вільнюс</item>
+		<item>Люксембург</item>
+		<item>Латвія</item>
+		<item>Рига</item>
+		<item>Лівія</item>
+		<item>Триполі</item>
+		<item>Марокко</item>
+		<item>Рабат</item>
+		<item>Монако</item>
+		<item>Молдова</item>
+		<item>Кишинів</item>
+		<item>Чорногорія</item>
+		<item>Подгориця</item>
+		<item>Мадагаскар</item>
+		<item>Антананаріву</item>
+		<item>Маршаллові Острови</item>
+		<item>Маджуро</item>
+		<item>Північна Македонія</item>
+		<item>Скоп\'є</item>
+		<item>Малі</item>
+		<item>Бамако</item>
+		<item>М\'янма</item>
+		<item>Найп\'їдо</item>
+		<item>Монголія</item>
+		<item>Улан-Батор</item>
+		<item>Мавританія</item>
+		<item>Нуакшот</item>
+		<item>Мальта</item>
+		<item>Валлетта</item>
+		<item>Маврикій</item>
+		<item>Порт-Луї</item>
+		<item>Мальдіви</item>
+		<item>Мале</item>
+		<item>Малаві</item>
+		<item>Лілонгве</item>
+		<item>Мексика</item>
+		<item>Мехіко</item>
+		<item>Малайзія</item>
+		<item>Куала-Лумпур</item>
+		<item>Мозамбік</item>
+		<item>Мапуту</item>
+		<item>Намібія</item>
+		<item>Віндгук</item>
+		<item>Нігер</item>
+		<item>Ніамей</item>
+		<item>Нігерія</item>
+		<item>Абуджа</item>
+		<item>Нікарагуа</item>
+		<item>Манагуа</item>
+		<item>Нідерланди</item>
+		<item>Амстердам</item>
+		<item>Норвегія</item>
+		<item>Осло</item>
+		<item>Непал</item>
+		<item>Катманду</item>
+		<item>Науру</item>
+		<item>Ярен</item>
+		<item>Нова Зеландія</item>
+		<item>Веллінгтон</item>
+		<item>Оман</item>
+		<item>Маскат</item>
+		<item>Панама</item>
+		<item>Перу</item>
+		<item>Ліма</item>
+		<item>Папуа Нова Гвінея</item>
+		<item>Порт-Морсбі</item>
+		<item>Філіппіни</item>
+		<item>Маніла</item>
+		<item>Пакистан</item>
+		<item>Ісламабад</item>
+		<item>Польща</item>
+		<item>Варшава</item>
+		<item>Португалія</item>
+		<item>Лісабон</item>
+		<item>Палау</item>
+		<item>Мелекеок</item>
+		<item>Парагвай</item>
+		<item>Асунсьйон</item>
+		<item>Катар</item>
+		<item>Доха</item>
+		<item>Румунія</item>
+		<item>Бухарест</item>
+		<item>Сербія</item>
+		<item>Белград</item>
+		<item>Росія</item>
+		<item>Москва</item>
+		<item>Руанда</item>
+		<item>Кігалі</item>
+		<item>Саудівська Аравія</item>
+		<item>Ер-Ріяд</item>
+		<item>Соломонові Острови</item>
+		<item>Хоніара</item>
+		<item>Сейшельські Острови</item>
+		<item>Вікторія</item>
+		<item>Судан</item>
+		<item>Хартум</item>
+		<item>Південний Судан</item>
+		<item>Джуба</item>
+		<item>Швеція</item>
+		<item>Стокгольм</item>
+		<item>Сінгапур</item>
+		<item>Словенія</item>
+		<item>Любляна</item>
+		<item>Словаччина</item>
+		<item>Братислава</item>
+		<item>Сьєрра-Леоне</item>
+		<item>Фрітаун</item>
+		<item>Сан-Марино</item>
+		<item>Сенегал</item>
+		<item>Дакар</item>
+		<item>Сомалі</item>
+		<item>Могадішо</item>
+		<item>Суринам</item>
+		<item>Парамарибо</item>
+		<item>Сан-Томе і Принсіпі</item>
+		<item>Сан-Томе</item>
+		<item>Сальвадор</item>
+		<item>Сан-Сальвадор</item>
+		<item>Сирія</item>
+		<item>Дамаск</item>
+		<item>Есватіні</item>
+		<item>Мбабане</item>
+		<item>Чад</item>
+		<item>Нджамена</item>
+		<item>Того</item>
+		<item>Ломе</item>
+		<item>Таїланд</item>
+		<item>Бангкок</item>
+		<item>Таджикистан</item>
+		<item>Душанбе</item>
+		<item>Східний Тимор</item>
+		<item>Ділі</item>
+		<item>Туркменістан</item>
+		<item>Ашгабат</item>
+		<item>Туніс</item>
+		<item>Тонга</item>
+		<item>Нукуалофа</item>
+		<item>Туреччина</item>
+		<item>Анкара</item>
+		<item>Тринідад і Тобаго</item>
+		<item>Порт-оф-Спейн</item>
+		<item>Тувалу</item>
+		<item>Фунафуті</item>
+		<item>Танзанія</item>
+		<item>Додома</item>
+		<item>Україна</item>
+		<item>Київ</item>
+		<item>Уганда</item>
+		<item>Кампала</item>
+		<item>Сполучені Штати Америки</item>
+		<item>Вашингтон</item>
+		<item>Штат Вашингтон</item>
+		<item>Уругвай</item>
+		<item>Монтевідео</item>
+		<item>Узбекистан</item>
+		<item>Ташкент</item>
+		<item>Сент-Вінсент і Гренадини</item>
+		<item>Кінґстаун</item>
+		<item>Венесуела</item>
+		<item>Каракас</item>
+		<item>В\'єтнам</item>
+		<item>Ханой</item>
+		<item>Вануату</item>
+		<item>Порт-Віла</item>
+		<item>Самоа</item>
+		<item>Апіа</item>
+		<item>Ємен</item>
+		<item>Сана</item>
+		<item>Південно-Африканська Республіка</item>
+		<item>Преторія</item>
+		<item>Замбія</item>
+		<item>Лусака</item>
+		<item>Зімбабве</item>
+		<item>Хараре</item>
+		<item>Шанхай</item>
+		<item>Шеньчжень</item>
+		<item>Гуанчжоу</item>
+		<item>Стамбул</item>
+		<item>Лагос</item>
+		<item>Хошимін</item>
+		<item>Ченду</item>
+		<item>Лахор</item>
+		<item>Мумбай</item>
+		<item>Сан-Паулу</item>
+		<item>Карачі</item>
+		<item>Тяньцзінь</item>
+		<item>Ухань</item>
+		<item>Дунгуань</item>
+		<item>Сіань</item>
+		<item>Йоганнесбург</item>
+		<item>Нанкін</item>
+		<item>Ханчжоу</item>
+		<item>Фошань</item>
+		<item>Нью-Йорк</item>
+		<item>Бенгалуру</item>
+		<item>Тайбей</item>
+		<item>Чунцін</item>
+		<item>Гонконгська фондова біржа</item>
+		<item>Учжун</item>
+		<item>Ціндао</item>
+		<item>Шеньян</item>
+		<item>Гайдерабад</item>
+		<item>Ріо-де-Жанейро</item>
+		<item>Сучжоу</item>
+		<item>Пусі</item>
+		<item>Ахмедабад</item>
+		<item>Абіджан</item>
+		<item>Пудун</item>
+		<item>Сідней</item>
+		<item>Мельбурн</item>
+		<item>Дар-ес-Салам</item>
+		<item>Санкт-Петербург</item>
+		<item>Александрія</item>
+		<item>Харбін</item>
+		<item>Хефей</item>
+		<item>Далянь</item>
+		<item>Кано</item>
+		<item>Кейптаун</item>
+		<item>Пешавар</item>
+		<item>Чанчунь</item>
+		<item>Джидда</item>
+		<item>Ченнай</item>
+		<item>Колката</item>
+		<item>Сямень</item>
+		<item>Сурат</item>
+		<item>Янгон</item>
+		<item>Баоань</item>
+		<item>Усі</item>
+		<item>Гіза</item>
+		<item>Цзінань</item>
+		<item>Тайюань</item>
+		<item>Чженчжоу</item>
+		<item>Новий Тайбей</item>
+		<item>Нові Території</item>
+		<item>Шицзячжуан</item>
+		<item>Читтагонг</item>
+		<item>Куньмін</item>
+		<item>Чжуншань</item>
+		<item>Наньнін</item>
+		<item>Шаньтоу</item>
+		<item>Лос-Анджелес</item>
+		<item>Фейсалабад</item>
+		<item>Дубай</item>
+		<item>Йокогама</item>
+		<item>Фучжоу</item>
+		<item>Нінбо</item>
+		<item>Касабланка</item>
+		<item>Ібадан</item>
+		<item>Пуян</item>
+		<item>Шиянь</item>
+		<item>Таншань</item>
+		<item>Равалпінді</item>
+		<item>Люйлян</item>
+		<item>Дурбан</item>
+		<item>Чанчжоу</item>
+		<item>Пусан</item>
+		<item>Цзибо</item>
+		<item>Пуне</item>
+		<item>Бурса</item>
+		<item>Чанша</item>
+		<item>Кесон-Сіті</item>
+		<item>Джайпур</item>
+		<item>Ґуйян</item>
+		<item>Урумчі</item>
+		<item>Сурабая</item>
+		<item>Інчхон</item>
+		<item>Ланьчжоу</item>
+		<item>Ізмір</item>
+		<item>Хуейчжоу</item>
+		<item>Хайкоу</item>
+		<item>Тайчжун</item>
+		<item>Канпур</item>
+		<item>Торонто</item>
+		<item>Брисбен</item>
+		<item>Осака</item>
+		<item>Ліньї</item>
+		<item>Баодін</item>
+		<item>Гаосюн</item>
+		<item>Бруклін</item>
+		<item>Гуаякіль</item>
+		<item>Белу-Оризонті</item>
+		<item>Міньхан</item>
+		<item>Бачжун</item>
+		<item>Салвадор</item>
+		<item>Газіпур</item>
+		<item>Чикаго</item>
+		<item>Веньчжоу</item>
+		<item>Бекасі</item>
+		<item>Хайфон</item>
+		<item>Юньфу</item>
+		<item>Наві-Мумбаї</item>
+		<item>Кумасі</item>
+		<item>Бандунг</item>
+		<item>Гуджраванвала</item>
+		<item>Хуай\'ань</item>
+		<item>Медан</item>
+		<item>Лакнау</item>
+		<item>Наґпур</item>
+		<item>Форталеза</item>
+		<item>Калі</item>
+		<item>Перт</item>
+		<item>Тегу</item>
+		<item>Наньчан</item>
+		<item>Хух-Хото</item>
+		<item>Наґоя</item>
+		<item>Квінз</item>
+		<item>Х’юстон</item>
+		<item>Мешхед</item>
+		<item>Шаосін</item>
+		<item>Наньтун</item>
+		<item>Баошань</item>
+		<item>Коулун</item>
+		<item>Яньтай</item>
+		<item>Газіантеп</item>
+		<item>Лубумбаші</item>
+		<item>Манаус</item>
+		<item>Чжухай</item>
+		<item>Мултан</item>
+		<item>Депок</item>
+		<item>Баотоу</item>
+		<item>Коїмбатур</item>
+		<item>Цін\'ян</item>
+		<item>Порт-Гаркорт</item>
+		<item>Кордова</item>
+		<item>Мбужі-Маї</item>
+		<item>Алеппо</item>
+		<item>Куньшань</item>
+		<item>Еверест</item>
+		<item>K2</item>
+		<item>Гора Фудзі</item>
+		<item>Кіліманджаро</item>
+		<item>Монблан</item>
+		<item>Столова гора</item>
+		<item>Ельбрус</item>
+		<item>Олімп</item>
+		<item>Ніл</item>
+		<item>Амазонка</item>
+		<item>Янцзи</item>
+		<item>Міссісіпі</item>
+		<item>Ганг</item>
+		<item>Дунай</item>
+		<item>Темза</item>
+		<item>Волга</item>
+		<item>Рейн</item>
+		<item>Конго</item>
+		<item>Хуанхе</item>
+		<item>Колорадо</item>
+		<item>Інд</item>
+		<item>Тигр</item>
+		<item>Євфрат</item>
+		<item>Сена</item>
+		<item>Замбезі</item>
+		<item>Ріо-Ґранде</item>
+		<item>Брахмапутра</item>
+		<item>По</item>
+		<item>Сава</item>
+		<item>Драва</item>
+		<item>Гудзон</item>
+		<item>Амур</item>
+		<item>Дніпро</item>
+		<item>Балі</item>
+		<item>Сардинія</item>
+		<item>Сицилія</item>
+		<item>Крит</item>
+		<item>Мауї</item>
+		<item>Хвар</item>
+		<item>Мальорка</item>
+		<item>Галапагоські острови</item>
+		<item>Європа</item>
+		<item>Азія</item>
+		<item>Африка</item>
+		<item>Антарктида</item>
+		<item>Північна Америка</item>
+		<item>Південна Америка</item>
+		<item>Сахара</item>
+		<item>Ґобі</item>
+		<item>Атакама</item>
+		<item>Середземне море</item>
+		<item>Чорне море</item>
+		<item>Мертве море</item>
+		<item>Червоне море</item>
+		<item>Балтійське море</item>
+		<item>Лох-Несс</item>
+		<item>Великий каньйон</item>
+		<item>Великий бар\'єрний риф</item>
+		<item>Ніагарський водоспад</item>
+		<item>Везувій</item>
+		<item>Етна</item>
+		<item>Кракатау</item>
+		<item>Сибір</item>
+		<item>Балканський півострів</item>
+		<item>Аляска</item>
+		<item>Каліфорнія</item>
+		<item>Баварія</item>
+		<item>Тоскана</item>
+		<item>Гренландія</item>
+		<item>Гаваї</item>
+		<item>Тасманія</item>
+		<item>Корсика</item>
+		<item>Суецький канал</item>
+		<item>Панамський канал</item>
+		<item>Босфор</item>
+		<item>Гібралтарська протока</item>
+		<item>Алабама</item>
+		<item>Аризона</item>
+		<item>Арканзас</item>
+		<item>Коннектикут</item>
+		<item>Делавер</item>
+		<item>Флорида</item>
+		<item>Айдахо</item>
+		<item>Іллінойс</item>
+		<item>Індіана</item>
+		<item>Айова</item>
+		<item>Канзас</item>
+		<item>Кентуккі</item>
+		<item>Луїзіана</item>
+		<item>Мен</item>
+		<item>Меріленд</item>
+		<item>Массачусетс</item>
+		<item>Мічиган</item>
+		<item>Міннесота</item>
+		<item>Міссурі</item>
+		<item>Монтана</item>
+		<item>Небраска</item>
+		<item>Невада</item>
+		<item>Нью-Гемпшир</item>
+		<item>Нью-Джерсі</item>
+		<item>Нью-Мексико</item>
+		<item>Північна Кароліна</item>
+		<item>Північна Дакота</item>
+		<item>Огайо</item>
+		<item>Оклахома</item>
+		<item>Орегон</item>
+		<item>Пенсільванія</item>
+		<item>Род-Айленд</item>
+		<item>Південна Кароліна</item>
+		<item>Південна Дакота</item>
+		<item>Теннессі</item>
+		<item>Техас</item>
+		<item>Юта</item>
+		<item>Вермонт</item>
+		<item>Вірджинія</item>
+		<item>Західна Вірджинія</item>
+		<item>Вісконсин</item>
+		<item>Вайомінг</item>
 	</string-array>
 </resources>

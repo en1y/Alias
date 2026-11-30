@@ -151,6 +151,8 @@
 	<string name="description6">Ένα μείγμα από πικάντικες λέξεις</string>
 	<string name="name7">Οι δικές σας λέξεις</string>
 	<string name="description7">Οι λέξεις που δημιουργήσατε! Μπορείτε να τις διαχειριστείτε από τις ρυθμίσεις του πακέτου λέξεων</string>
+	<string name="name8">Γεωγραφία</string>
+	<string name="description8">Χώρες, πρωτεύουσες, πόλεις, ποτάμια, βουνά και άλλα</string>
 	<string-array name="words1" tools:ignore="InconsistentArrays">
 		<item>δύο</item>
 		<item>ζωή</item>
@@ -32098,5 +32100,656 @@
 		<item>χύσια</item>
 		<item>αιδοία</item>
 		<item>φερομόνες</item>
+	</string-array>
+	<string-array name="words8" tools:ignore="InconsistentArrays">
+		<item>Ανδόρρα</item>
+		<item>Ανδόρρα λα Βέλια</item>
+		<item>Ηνωμένα Αραβικά Εμιράτα</item>
+		<item>Άμπου Ντάμπι</item>
+		<item>Αφγανιστάν</item>
+		<item>Καμπούλ</item>
+		<item>Αντίγκουα και Μπαρμπούντα</item>
+		<item>Σεντ Τζονς</item>
+		<item>Αλβανία</item>
+		<item>Τίρανα</item>
+		<item>Αρμενία</item>
+		<item>Γερεβάν</item>
+		<item>Ανγκόλα</item>
+		<item>Λουάντα</item>
+		<item>Αργεντινή</item>
+		<item>Μπουένος Άιρες</item>
+		<item>Αυστρία</item>
+		<item>Βιέννη</item>
+		<item>Αυστραλία</item>
+		<item>Καμπέρα</item>
+		<item>Αζερμπαϊτζάν</item>
+		<item>Μπακού</item>
+		<item>Βοσνία και Ερζεγοβίνη</item>
+		<item>Σαράγιεβο</item>
+		<item>Μπαρμπάντος</item>
+		<item>Μπριτζτάουν</item>
+		<item>Μπανγκλαντές</item>
+		<item>Ντάκα</item>
+		<item>Βέλγιο</item>
+		<item>Βρυξέλλες</item>
+		<item>Μπουρκίνα Φάσο</item>
+		<item>Ουαγκαντουγκού</item>
+		<item>Βουλγαρία</item>
+		<item>Σόφια</item>
+		<item>Μπαχρέιν</item>
+		<item>Μανάμα</item>
+		<item>Μπουρούντι</item>
+		<item>Γκιτέγκα</item>
+		<item>Μπενίν</item>
+		<item>Πόρτο-Νόβο</item>
+		<item>Μπρουνέι</item>
+		<item>Μπαντάρ Σερί Μπεγκαβάν</item>
+		<item>Βολιβία</item>
+		<item>Σούκρε</item>
+		<item>Βραζιλία</item>
+		<item>Μπραζίλια</item>
+		<item>Μπαχάμες</item>
+		<item>Νασσάου</item>
+		<item>Μπουτάν</item>
+		<item>Τιμπού</item>
+		<item>Μποτσουάνα</item>
+		<item>Γκαμπορόνε</item>
+		<item>Λευκορωσία</item>
+		<item>Μινσκ</item>
+		<item>Μπελίζ</item>
+		<item>Μπελμοπάν</item>
+		<item>Καναδάς</item>
+		<item>Οττάβα</item>
+		<item>Λαϊκή Δημοκρατία του Κονγκό</item>
+		<item>Κινσασά</item>
+		<item>Κεντροαφρικανική Δημοκρατία</item>
+		<item>Μπανγκί</item>
+		<item>Δημοκρατία του Κονγκό</item>
+		<item>Μπραζαβίλ</item>
+		<item>Ελβετία</item>
+		<item>Βέρνη</item>
+		<item>Ακτή Ελεφαντοστού</item>
+		<item>Γιαμουσουκρό</item>
+		<item>Χιλή</item>
+		<item>Σαντιάγο</item>
+		<item>Καμερούν</item>
+		<item>Γιαουντέ</item>
+		<item>Κίνα</item>
+		<item>Πεκίνο</item>
+		<item>Κολομβία</item>
+		<item>Μπογκοτά</item>
+		<item>Κόστα Ρίκα</item>
+		<item>Σαν Χοσέ</item>
+		<item>Κούβα</item>
+		<item>Αβάνα</item>
+		<item>Πράσινο Ακρωτήριο</item>
+		<item>Πράια</item>
+		<item>Κύπρος</item>
+		<item>Λευκωσία</item>
+		<item>Τσεχία</item>
+		<item>Πράγα</item>
+		<item>Γερμανία</item>
+		<item>Βερολίνο</item>
+		<item>Τζιμπουτί</item>
+		<item>Δανία</item>
+		<item>Κοπεγχάγη</item>
+		<item>Ντομίνικα</item>
+		<item>Ροζό</item>
+		<item>Δομινικανή Δημοκρατία</item>
+		<item>Σάντο Ντομίγκο</item>
+		<item>Αλγερία</item>
+		<item>Αλγέρι</item>
+		<item>Ισημερινός</item>
+		<item>Κίτο</item>
+		<item>Εσθονία</item>
+		<item>Τάλιν</item>
+		<item>Αίγυπτος</item>
+		<item>Κάιρο</item>
+		<item>Ερυθραία</item>
+		<item>Ασμάρα</item>
+		<item>Ισπανία</item>
+		<item>Μαδρίτη</item>
+		<item>Αιθιοπία</item>
+		<item>Αντίς Αμπέμπα</item>
+		<item>Φινλανδία</item>
+		<item>Ελσίνκι</item>
+		<item>Φίτζι</item>
+		<item>Σούβα</item>
+		<item>Ομόσπονδες Πολιτείες της Μικρονησίας</item>
+		<item>Παλικίρ</item>
+		<item>Γαλλία</item>
+		<item>Παρίσι</item>
+		<item>Γκαμπόν</item>
+		<item>Λιμπρεβίλ</item>
+		<item>Ηνωμένο Βασίλειο</item>
+		<item>Λονδίνο</item>
+		<item>Γρενάδα</item>
+		<item>Σαιντ Τζόρτζις</item>
+		<item>Γεωργία</item>
+		<item>Τζόρτζια</item>
+		<item>Τιφλίδα</item>
+		<item>Γκάνα</item>
+		<item>Άκκρα</item>
+		<item>Γκάμπια</item>
+		<item>Μπανζούλ</item>
+		<item>Γουινέα</item>
+		<item>Κονακρί</item>
+		<item>Ισημερινή Γουινέα</item>
+		<item>Θιουδάδ ντε λα Παθ</item>
+		<item>Ελλάδα</item>
+		<item>Αθήνα</item>
+		<item>Γουατεμάλα</item>
+		<item>Πόλη της Γουατεμάλας</item>
+		<item>Γουινέα-Μπισσάου</item>
+		<item>Μπισάου</item>
+		<item>Γουιάνα</item>
+		<item>Τζώρτζταουν</item>
+		<item>Ονδούρα</item>
+		<item>Τεγκουσιγκάλπα</item>
+		<item>Κροατία</item>
+		<item>Ζάγκρεμπ</item>
+		<item>Αϊτή</item>
+		<item>Πορ-ω-Πρενς</item>
+		<item>Ουγγαρία</item>
+		<item>Βουδαπέστη</item>
+		<item>Ινδονησία</item>
+		<item>Τζακάρτα</item>
+		<item>Ιρλανδία</item>
+		<item>Δουβλίνο</item>
+		<item>Ισραήλ</item>
+		<item>Ιερουσαλήμ</item>
+		<item>Ινδία</item>
+		<item>Δελχί</item>
+		<item>Ιράκ</item>
+		<item>Βαγδάτη</item>
+		<item>Ιράν</item>
+		<item>Τεχεράνη</item>
+		<item>Ισλανδία</item>
+		<item>Ρέικιαβικ</item>
+		<item>Ιταλία</item>
+		<item>Ρώμη</item>
+		<item>Τζαμάικα</item>
+		<item>Κίνγκστον</item>
+		<item>Ιορδανία</item>
+		<item>Ιορδάνης ποταμός</item>
+		<item>Αμμάν</item>
+		<item>Ιαπωνία</item>
+		<item>Τόκιο</item>
+		<item>Κένυα</item>
+		<item>Ναϊρόμπι</item>
+		<item>Κιργιζία</item>
+		<item>Μπισκέκ</item>
+		<item>Καμπότζη</item>
+		<item>Πνομ Πεν</item>
+		<item>Κιριμπάτι</item>
+		<item>Ταράουα</item>
+		<item>Κομόρες</item>
+		<item>Μορονί</item>
+		<item>Άγιος Χριστόφορος και Νέβις</item>
+		<item>Μπαστέρ</item>
+		<item>Βόρεια Κορέα</item>
+		<item>Πιονγιάνγκ</item>
+		<item>Νότια Κορέα</item>
+		<item>Σεούλ</item>
+		<item>Κουβέιτ</item>
+		<item>Καζακστάν</item>
+		<item>Αστανά</item>
+		<item>Λάος</item>
+		<item>Βιεντιάν</item>
+		<item>Λίβανος</item>
+		<item>Βηρυτός</item>
+		<item>Αγία Λουκία</item>
+		<item>Κάστρις</item>
+		<item>Λίχτενσταϊν</item>
+		<item>Βαντούζ</item>
+		<item>Σρι Λάνκα</item>
+		<item>Κολόμπο</item>
+		<item>Λιβερία</item>
+		<item>Μονρόβια</item>
+		<item>Λεσότο</item>
+		<item>Μαζέρου</item>
+		<item>Λιθουανία</item>
+		<item>Βίλνιους</item>
+		<item>Λουξεμβούργο</item>
+		<item>Λετονία</item>
+		<item>Ρίγα</item>
+		<item>Λιβύη</item>
+		<item>Τρίπολη</item>
+		<item>Μαρόκο</item>
+		<item>Ραμπάτ</item>
+		<item>Μονακό</item>
+		<item>Μολδαβία</item>
+		<item>Κισινάου</item>
+		<item>Μαυροβούνιο</item>
+		<item>Ποντγκόριτσα</item>
+		<item>Μαδαγασκάρη</item>
+		<item>Ανταναναρίβο</item>
+		<item>Νησιά Μάρσαλ</item>
+		<item>Ματζούρο</item>
+		<item>Βόρεια Μακεδονία</item>
+		<item>Σκόπια</item>
+		<item>Μάλι</item>
+		<item>Μπαμακό</item>
+		<item>Μιανμάρ</item>
+		<item>Νέπιντο</item>
+		<item>Μογγολία</item>
+		<item>Ουλάν Μπατόρ</item>
+		<item>Μαυριτανία</item>
+		<item>Νουακσότ</item>
+		<item>Μάλτα</item>
+		<item>Βαλέτα</item>
+		<item>Μαυρίκιος</item>
+		<item>Πορ-Λουί</item>
+		<item>Μαλδίβες</item>
+		<item>Μαλέ</item>
+		<item>Μαλάουι</item>
+		<item>Λιλόνγκουε</item>
+		<item>Μεξικό</item>
+		<item>Πόλη του Μεξικού</item>
+		<item>Μαλαισία</item>
+		<item>Κουάλα Λουμπούρ</item>
+		<item>Μοζαμβίκη</item>
+		<item>Μαπούτο</item>
+		<item>Ναμίμπια</item>
+		<item>Βίντχουκ</item>
+		<item>Νίγηρας</item>
+		<item>Νίγηρας ποταμός</item>
+		<item>Νιαμέυ</item>
+		<item>Νιγηρία</item>
+		<item>Αμπούτζα</item>
+		<item>Νικαράγουα</item>
+		<item>Μανάγκουα</item>
+		<item>Ολλανδία</item>
+		<item>Άμστερνταμ</item>
+		<item>Νορβηγία</item>
+		<item>Όσλο</item>
+		<item>Νεπάλ</item>
+		<item>Κατμαντού</item>
+		<item>Ναοερό</item>
+		<item>Γιαρέν</item>
+		<item>Νέα Ζηλανδία</item>
+		<item>Ουέλλινγκτον</item>
+		<item>Ομάν</item>
+		<item>Μουσκάτ</item>
+		<item>Παναμάς</item>
+		<item>Πόλη του Παναμά</item>
+		<item>Περού</item>
+		<item>Λίμα</item>
+		<item>Παπούα Νέα Γουινέα</item>
+		<item>Πορτ Μόρεσμπι</item>
+		<item>Φιλιππίνες</item>
+		<item>Μανίλα</item>
+		<item>Πακιστάν</item>
+		<item>Ισλαμαμπάντ</item>
+		<item>Πολωνία</item>
+		<item>Βαρσοβία</item>
+		<item>Πορτογαλία</item>
+		<item>Λισαβόνα</item>
+		<item>Παλάου</item>
+		<item>Μελεκέοκ</item>
+		<item>Παραγουάη</item>
+		<item>Ασουνσιόν</item>
+		<item>Κατάρ</item>
+		<item>Ντόχα</item>
+		<item>Ρουμανία</item>
+		<item>Βουκουρέστι</item>
+		<item>Σερβία</item>
+		<item>Βελιγράδι</item>
+		<item>Ρωσία</item>
+		<item>Μόσχα</item>
+		<item>Ρουάντα</item>
+		<item>Κιγκάλι</item>
+		<item>Σαουδική Αραβία</item>
+		<item>Ριάντ</item>
+		<item>Νησιά Σολομώντα</item>
+		<item>Ονιάρα</item>
+		<item>Σεϋχέλλες</item>
+		<item>Βικτώρια</item>
+		<item>Σουδάν</item>
+		<item>Χαρτούμ</item>
+		<item>Νότιο Σουδάν</item>
+		<item>Τζούμπα</item>
+		<item>Σουηδία</item>
+		<item>Στοκχόλμη</item>
+		<item>Σιγκαπούρη</item>
+		<item>Σλοβενία</item>
+		<item>Λιουμπλιάνα</item>
+		<item>Σλοβακία</item>
+		<item>Μπρατισλάβα</item>
+		<item>Σιέρα Λεόνε</item>
+		<item>Φρίταουν</item>
+		<item>Άγιος Μαρίνος</item>
+		<item>Σενεγάλη</item>
+		<item>Ντακάρ</item>
+		<item>Σομαλία</item>
+		<item>Μογκαντίσου</item>
+		<item>Σουρινάμ</item>
+		<item>Παραμαρίμπο</item>
+		<item>Σάο Τομέ και Πρίνσιπε</item>
+		<item>Σάο Τομέ</item>
+		<item>Ελ Σαλβαδόρ</item>
+		<item>Σαν Σαλβαδόρ</item>
+		<item>Συρία</item>
+		<item>Δαμασκός</item>
+		<item>Εσουατίνι</item>
+		<item>Μπαμπάνε</item>
+		<item>Τσαντ</item>
+		<item>Ντζαμένα</item>
+		<item>Τόγκο</item>
+		<item>Λομέ</item>
+		<item>Ταϊλάνδη</item>
+		<item>Μπανγκόκ</item>
+		<item>Τατζικιστάν</item>
+		<item>Ντουσαμπέ</item>
+		<item>Ανατολικό Τιμόρ</item>
+		<item>Ντίλι</item>
+		<item>Τουρκμενιστάν</item>
+		<item>Ασγκαμπάτ</item>
+		<item>Τυνησία</item>
+		<item>Τύνιδα</item>
+		<item>Τόνγκα</item>
+		<item>Νουκουαλόφα</item>
+		<item>Τουρκία</item>
+		<item>Άγκυρα</item>
+		<item>Τρινιντάντ και Τομπάγκο</item>
+		<item>Πορτ-οφ-Σπέιν</item>
+		<item>Τουβαλού</item>
+		<item>Φουναφούτι</item>
+		<item>Τανζανία</item>
+		<item>Ντοντόμα</item>
+		<item>Ουκρανία</item>
+		<item>Κίεβο</item>
+		<item>Ουγκάντα</item>
+		<item>Καμπάλα</item>
+		<item>Ηνωμένες Πολιτείες Αμερικής</item>
+		<item>Ουάσινγκτον</item>
+		<item>Ουρουγουάη</item>
+		<item>Μοντεβιδέο</item>
+		<item>Ουζμπεκιστάν</item>
+		<item>Τασκένδη</item>
+		<item>Άγιος Βικέντιος και Γρεναδίνες</item>
+		<item>Κίνγκσταουν</item>
+		<item>Βενεζουέλα</item>
+		<item>Καράκας</item>
+		<item>Βιετνάμ</item>
+		<item>Ανόι</item>
+		<item>Βανουάτου</item>
+		<item>Πορτ Βίλα</item>
+		<item>Σαμόα</item>
+		<item>Απία</item>
+		<item>Υεμένη</item>
+		<item>Σαναά</item>
+		<item>Νότια Αφρική</item>
+		<item>Πρετόρια</item>
+		<item>Ζάμπια</item>
+		<item>Λουσάκα</item>
+		<item>Ζιμπάμπουε</item>
+		<item>Χαράρε</item>
+		<item>Σαγκάη</item>
+		<item>Σεντσέν</item>
+		<item>Κουανγκτσόου</item>
+		<item>Κωνσταντινούπολη</item>
+		<item>Λάγος</item>
+		<item>Χο Τσι Μινχ</item>
+		<item>Τσενγκτού</item>
+		<item>Λαχόρη</item>
+		<item>Μουμπάι</item>
+		<item>Σάο Πάολο</item>
+		<item>Καράτσι</item>
+		<item>Τιεντσίν</item>
+		<item>Γουχάν</item>
+		<item>Ντογκουάν</item>
+		<item>Σιάν</item>
+		<item>Γιοχάνεσμπουργκ</item>
+		<item>Ναντσίνγκ</item>
+		<item>Χανγκτσόου</item>
+		<item>Φοσάν</item>
+		<item>Νέα Υόρκη</item>
+		<item>Μπανγκαλόρ</item>
+		<item>Ταϊπέι</item>
+		<item>Τσονγκίνγκ</item>
+		<item>HKEX</item>
+		<item>Γουτσόνγκ</item>
+		<item>Τσινγκτάο</item>
+		<item>Σενγιάνγκ</item>
+		<item>Χαϊντεραμπάντ</item>
+		<item>Ρίο Ντε Τζανέιρο</item>
+		<item>Σουτσόου</item>
+		<item>Αχμενταμπάντ</item>
+		<item>Αμπιτζάν</item>
+		<item>Πουντόνγκ</item>
+		<item>Σίδνεϊ</item>
+		<item>Μελβούρνη</item>
+		<item>Νταρ ες Σαλάμ</item>
+		<item>Αγία Πετρούπολη</item>
+		<item>Αλεξάνδρεια</item>
+		<item>Χαρμπίν</item>
+		<item>Χεφέι</item>
+		<item>Νταλιάν</item>
+		<item>Κάνο</item>
+		<item>Κέιπ Τάουν</item>
+		<item>Πεσαβάρ</item>
+		<item>Τσανγκτσούν</item>
+		<item>Τζέντα</item>
+		<item>Τσεννάι</item>
+		<item>Καλκούτα</item>
+		<item>Σιαμέν</item>
+		<item>Σουράτ</item>
+		<item>Γιανγκόν</item>
+		<item>Γουσί</item>
+		<item>Γκίζα</item>
+		<item>Τζινάν</item>
+		<item>Ταϊγιουάν</item>
+		<item>Τσεντσόου</item>
+		<item>Νέα Ταϊπέι</item>
+		<item>Νέα Εδάφη</item>
+		<item>Σιτζιατσουάγκ</item>
+		<item>Τσιταγκόνγκ</item>
+		<item>Κουνμίνγκ</item>
+		<item>Τζόνγκσαν</item>
+		<item>Νανίνγκ</item>
+		<item>Σαντόου</item>
+		<item>Λος Άντζελες</item>
+		<item>Φαϊσαλάμπαντ</item>
+		<item>Ντουμπάι</item>
+		<item>Γιοκοχάμα</item>
+		<item>Φουτσόου</item>
+		<item>Νινγκμπό</item>
+		<item>Καζαμπλάνκα</item>
+		<item>Ιμπαντάν</item>
+		<item>Πούγιανγκ</item>
+		<item>Σίγιαν</item>
+		<item>Τανγκσάν</item>
+		<item>Ραβαλπίντι</item>
+		<item>Λούλιανγκ</item>
+		<item>Ντέρμπαν</item>
+		<item>Τσανγκτσόου</item>
+		<item>Μπουσάν</item>
+		<item>Τζιμπό</item>
+		<item>Πούνε</item>
+		<item>Προύσα</item>
+		<item>Τσανγκσά</item>
+		<item>Πόλη της Κουεζόν</item>
+		<item>Τζαϊπούρ</item>
+		<item>Κουεϊγιάνγκ</item>
+		<item>Ουρούμκι</item>
+		<item>Σουραμπάγια</item>
+		<item>Ίντσον</item>
+		<item>Λαντσόου</item>
+		<item>Σμύρνη</item>
+		<item>Χουϊτζόου</item>
+		<item>Χαϊκού</item>
+		<item>Ταϊτσούνγκ</item>
+		<item>Κανπούρ</item>
+		<item>Τορόντο</item>
+		<item>Μπρίσμπεϊν</item>
+		<item>Οσάκα</item>
+		<item>Λινγί</item>
+		<item>Μπαοντίνγκ</item>
+		<item>Καοσιούνγκ</item>
+		<item>Μπρούκλιν</item>
+		<item>Γουαγιακίλ</item>
+		<item>Μπέλο Οριζόντε</item>
+		<item>Μπάζονγκ</item>
+		<item>Σαλβαδόρ</item>
+		<item>Γκαζιπούρ</item>
+		<item>Σικάγο</item>
+		<item>Γουενζού</item>
+		<item>Μπεκασί</item>
+		<item>Χάι Φονγκ</item>
+		<item>Νάβι Μουμπάι</item>
+		<item>Κουμάσι</item>
+		<item>Μπαντούνγκ</item>
+		<item>Γκουτζρανβάλα</item>
+		<item>Χουαϊάν</item>
+		<item>Μεντάν</item>
+		<item>Λάκναου</item>
+		<item>Ναγκπούρ</item>
+		<item>Φορταλέζα</item>
+		<item>Κάλι</item>
+		<item>Περθ</item>
+		<item>Ντέγκου</item>
+		<item>Ναντσάνγκ</item>
+		<item>Χοχότ</item>
+		<item>Ναγκόγια</item>
+		<item>Κουίνς</item>
+		<item>Χιούστον</item>
+		<item>Μασχάντ</item>
+		<item>Σάοσιν</item>
+		<item>Ναντόνγκ</item>
+		<item>Κόουλουν</item>
+		<item>Γιαντάι</item>
+		<item>Γκαζιαντέπ</item>
+		<item>Λουμπουμπάσι</item>
+		<item>Μανάους</item>
+		<item>Τζουχάι</item>
+		<item>Μουλτάν</item>
+		<item>Ντεπόκ</item>
+		<item>Μπαοτού</item>
+		<item>Κοϊμπατούρ</item>
+		<item>Τσινγκγιάνγκ</item>
+		<item>Πορτ Χάρκορτ</item>
+		<item>Κόρδοβα</item>
+		<item>Μπούτζι-Μάγι</item>
+		<item>Χαλέπι</item>
+		<item>Έβερεστ</item>
+		<item>Κ2</item>
+		<item>Φούτζι</item>
+		<item>Κιλιμάντζαρο</item>
+		<item>Λευκό Όρος</item>
+		<item>Ελμπρούς</item>
+		<item>Όλυμπος</item>
+		<item>Νείλος</item>
+		<item>Αμαζόνιος</item>
+		<item>Γιανγκτσέ</item>
+		<item>Μισισίπι</item>
+		<item>Μισσισσιππής</item>
+		<item>Γάγγης</item>
+		<item>Δούναβης</item>
+		<item>Τάμεσης</item>
+		<item>Βόλγας</item>
+		<item>Ρήνος</item>
+		<item>Κονγκό</item>
+		<item>Κίτρινος Ποταμός</item>
+		<item>Κολοράντο</item>
+		<item>Ινδός ποταμός</item>
+		<item>Τίγρης ποταμός</item>
+		<item>Ευφράτης</item>
+		<item>Σηκουάνας</item>
+		<item>Ζαμβέζης</item>
+		<item>Ρίο Γκράντε</item>
+		<item>Βραχμαπούτρας</item>
+		<item>Πάδος</item>
+		<item>Σάβα</item>
+		<item>Δράβος</item>
+		<item>Χάντσον</item>
+		<item>Αμούρ</item>
+		<item>Δνείπερος</item>
+		<item>Μπαλί</item>
+		<item>Σαρδηνία</item>
+		<item>Σικελία</item>
+		<item>Κρήτη</item>
+		<item>Μάουι</item>
+		<item>Χβαρ</item>
+		<item>Μαγιόρκα</item>
+		<item>Νησιά Γκαλάπαγος</item>
+		<item>Ευρώπη</item>
+		<item>Ασία</item>
+		<item>Αφρική</item>
+		<item>Ανταρκτική</item>
+		<item>Βόρεια Αμερική</item>
+		<item>Νότια Αμερική</item>
+		<item>Σαχάρα</item>
+		<item>Γκόμπι</item>
+		<item>Ατακάμα</item>
+		<item>Μεσόγειος Θάλασσα</item>
+		<item>Μαύρη Θάλασσα</item>
+		<item>Νεκρά θάλασσα</item>
+		<item>Ερυθρά Θάλασσα</item>
+		<item>Βαλτική Θάλασσα</item>
+		<item>Λοχ Νες</item>
+		<item>Γκραν Κάνιον</item>
+		<item>Μεγάλος Κοραλλιογενής Ύφαλος</item>
+		<item>Καταρράκτες Βικτωρίας</item>
+		<item>Καταρράκτες του Νιαγάρα</item>
+		<item>Όρος Βεζούβιος</item>
+		<item>Αίτνα</item>
+		<item>Κρακατόα</item>
+		<item>Σιβηρία</item>
+		<item>Βαλκάνια</item>
+		<item>Αλάσκα</item>
+		<item>Καλιφόρνια</item>
+		<item>Βαυαρία</item>
+		<item>Τοσκάνη</item>
+		<item>Γροιλανδία</item>
+		<item>Χαβάη</item>
+		<item>Τασμανία</item>
+		<item>Κορσική</item>
+		<item>Διώρυγα Σουέζ</item>
+		<item>Διώρυγα Παναμά</item>
+		<item>Βόσπορος</item>
+		<item>Στενό του Γιβραλτάρ</item>
+		<item>Αλαμπάμα</item>
+		<item>Αριζόνα</item>
+		<item>Άρκανσο</item>
+		<item>Κονέκτικατ</item>
+		<item>Ντέλαγουερ</item>
+		<item>Φλόριντα</item>
+		<item>Άινταχο</item>
+		<item>Ιλινόι</item>
+		<item>Ιντιάνα</item>
+		<item>Άιοβα</item>
+		<item>Κάνσας</item>
+		<item>Κεντάκι</item>
+		<item>Λουιζιάνα</item>
+		<item>Μέιν</item>
+		<item>Μέριλαντ</item>
+		<item>Μασαχουσέτη</item>
+		<item>Μίσιγκαν</item>
+		<item>Μινεσότα</item>
+		<item>Μιζούρι</item>
+		<item>Μοντάνα</item>
+		<item>Νεμπράσκα</item>
+		<item>Νεβάδα</item>
+		<item>Νιου Χάμσαϊρ</item>
+		<item>Νιου Τζέρσεϊ</item>
+		<item>Νέο Μεξικό</item>
+		<item>Βόρεια Καρολίνα</item>
+		<item>Βόρεια Ντακότα</item>
+		<item>Οχάιο</item>
+		<item>Οκλαχόμα</item>
+		<item>Όρεγκον</item>
+		<item>Πενσιλβάνια</item>
+		<item>Ρόουντ Άιλαντ</item>
+		<item>Νότια Καρολίνα</item>
+		<item>Νότια Ντακότα</item>
+		<item>Τενεσί</item>
+		<item>Τέξας</item>
+		<item>Γιούτα</item>
+		<item>Βερμόντ</item>
+		<item>Βιρτζίνια</item>
+		<item>Δυτική Βιρτζίνια</item>
+		<item>Ουισκόνσιν</item>
+		<item>Ουαϊόμινγκ</item>
 	</string-array>
 </resources>

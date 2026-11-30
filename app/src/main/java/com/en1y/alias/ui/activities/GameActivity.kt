@@ -550,7 +550,7 @@ fun WordPackSettings(
             }
             Text(wordPack.title, style = MaterialTheme.typography.headlineSmall)
             Text(wordPack.description, style = MaterialTheme.typography.bodySmall)
-            if (wordPack != WordPack.Pack7) WordFormsSwitch(game.settings)
+            if (wordPack in WordPack.Pack1..WordPack.Pack6) WordFormsSwitch(game.settings)
 
             var query by remember { mutableStateOf("") }
             val words = remember(wordPack, CustomWordPack.words.size, game.settings.wordForms) {
