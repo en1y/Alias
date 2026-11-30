@@ -18,10 +18,12 @@ class GameSetting {
     var wordsWinCondition by mutableIntStateOf(100)
     var lastWordCanBeGuessed by mutableStateOf(false)
     var skippedWordSubtractsPoints by mutableStateOf(true)
+    var wordForms by mutableStateOf(false)
+
+    fun words(res: Resources) = wordPacks.map { it.words(res, wordForms) }
 
     fun canStartUpGame(res: Resources): Boolean {
-        return wordPacks.isNotEmpty() && tm.teams.size in MinTeamsSize..MaxTeamsSize && wordPacks.flatMap { it.words(res) }
-            .isNotEmpty()
+        return wordPacks.isNotEmpty() && tm.teams.size in MinTeamsSize..MaxTeamsSize && words(res).any { it.isNotEmpty() }
     }
 
     fun gameStartupCheck(context: Context, res: Resources): String {
@@ -31,8 +33,7 @@ class GameSetting {
             return context.getString(R.string.error_too_few_teams, MinTeamsSize)
         if (tm.teams.size > MaxTeamsSize)
             return context.getString(R.string.error_too_many_teams, MaxTeamsSize)
-        if (wordPacks.flatMap { it.words(res) }
-                .isEmpty())
+        if (words(res).all { it.isEmpty() })
             return context.getString(R.string.error_no_words)
         return ""
     }

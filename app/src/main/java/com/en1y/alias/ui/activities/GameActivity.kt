@@ -119,6 +119,7 @@ import androidx.core.content.edit
 import androidx.core.net.toUri
 import com.en1y.alias.data.CustomWordPack
 import com.en1y.alias.data.Game
+import com.en1y.alias.data.GameSetting
 import com.en1y.alias.data.Round
 import com.en1y.alias.data.WordPack
 import com.en1y.alias.logic.AllWordsGuessed
@@ -179,7 +180,7 @@ class GameActivity : AppCompatActivity() {
                         11 -> WordPacksSettings(game) { wordPackSettings = it }
                         101 -> ChooseLanguageScreen(onNext = { step = 10 })
                         102 -> ThemeChoosingScreen()
-                        201 -> WordPackSettings(wordPackSettings)
+                        201 -> WordPackSettings(wordPackSettings, game)
                     }
                 }
             }
@@ -531,7 +532,8 @@ fun AppSettings() {
 
 @Composable
 fun WordPackSettings(
-    wordPack: WordPack = WordPack.Pack1
+    wordPack: WordPack = WordPack.Pack1,
+    game: Game = remember { Game() }
 ) {
     val resources = LocalResources.current
 
@@ -548,9 +550,12 @@ fun WordPackSettings(
             }
             Text(wordPack.title, style = MaterialTheme.typography.headlineSmall)
             Text(wordPack.description, style = MaterialTheme.typography.bodySmall)
+            if (wordPack != WordPack.Pack7) WordFormsSwitch(game.settings)
 
             var query by remember { mutableStateOf("") }
-            val words = remember(wordPack, CustomWordPack.words.size) { wordPack.words(resources).withIndex().toList() }
+            val words = remember(wordPack, CustomWordPack.words.size, game.settings.wordForms) {
+                wordPack.words(resources, game.settings.wordForms).withIndex().toList()
+            }
 
             if (wordPack in WordPack.Pack1..WordPack.Pack5)
                 Text(
@@ -659,6 +664,17 @@ fun WordPackSettings(
 }
 
 @Composable
+fun WordFormsSwitch(s: GameSetting) = Panel(Modifier.padding(16.dp)) {
+    Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            Text(stringResource(R.string.word_forms), style = MaterialTheme.typography.titleMedium)
+            Text(stringResource(R.string.word_forms_description), style = MaterialTheme.typography.bodySmall)
+        }
+        AliasSwitch(s.wordForms, { s.wordForms = it })
+    }
+}
+
+@Composable
 fun WordPacksSettings(
     game: Game = remember { Game() },
     onOpenPackSettings: (WordPack) -> Unit = {}
@@ -685,6 +701,7 @@ fun WordPacksSettings(
             }
             Text(stringResource(R.string.word_packs), style = MaterialTheme.typography.headlineSmall)
             Text(stringResource(R.string.word_packs_description), style = MaterialTheme.typography.bodyMedium)
+            WordFormsSwitch(s)
             @Composable
             fun WordPackElement(
                 wordPack: WordPack,
@@ -750,7 +767,7 @@ fun WordPacksSettings(
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 WordPack.entries.forEach {
-                    WordPackElement(it, it.title, it.description, remember(it) { it.words(res).size })
+                    WordPackElement(it, it.title, it.description, remember(it, s.wordForms) { it.words(res, s.wordForms).size })
                 }
             }
             AliasButton(
@@ -953,7 +970,7 @@ fun GameSettings(
                     modifier = Modifier.fillMaxWidth(),
                     onClick = {
                         if (s.canStartUpGame(resources)) {
-                            game.start(s.wordPacks.map { it.words(resources) })
+                            game.start(s.words(resources))
                             step = 2
                         } else {
                             errorLabel = s.gameStartupCheck(context, resources)
@@ -965,7 +982,7 @@ fun GameSettings(
                 }
             }
             NewGameDialog(showDialog, { showDialog = false }) {
-                game.reset(s.wordPacks.map { it.words(resources) })
+                game.reset(s.words(resources))
                 showDialog = false
             }
         }
@@ -1087,7 +1104,7 @@ fun PreRoundScreen(
                 }
             }
             NewGameDialog(showDialog, { showDialog = false }) {
-                game.reset(game.settings.wordPacks.map { it.words(resources) })
+                game.reset(game.settings.words(resources))
                 showDialog = false
                 step = 1
             }
