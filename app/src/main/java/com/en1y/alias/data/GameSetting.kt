@@ -11,9 +11,10 @@ import com.en1y.alias.logic.MaxTeamsSize
 import com.en1y.alias.logic.MinTeamsSize
 import com.en1y.alias.manager.TeamManager
 
-class GameSetting {
+class GameSetting(
+    val tm: TeamManager = TeamManager()
+) {
     var wordPacks by mutableStateOf(emptySet<WordPack>())
-    val tm = TeamManager()
     var timePerRound by mutableIntStateOf(60)
     var wordsWinCondition by mutableIntStateOf(100)
     var lastWordCanBeGuessed by mutableStateOf(false)
@@ -37,5 +38,4 @@ class GameSetting {
             return context.getString(R.string.error_no_words)
         return ""
     }
-
 }

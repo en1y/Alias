@@ -1,26 +1,40 @@
 package com.en1y.alias.data
 
+import android.content.Context
+import android.content.SharedPreferences
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.core.content.edit
 import androidx.lifecycle.ViewModel
+import com.en1y.alias.data.saved.SavedGame
+import com.en1y.alias.data.saved.SavedGameSetting
+import com.en1y.alias.data.saved.SavedTeamManager
+import kotlinx.serialization.json.Json
 
 class Game : ViewModel() { // ViewModel lets the game survive activity recreate
-    val settings = GameSetting()
+
+    var settings = GameSetting()
     val teamManager get() = settings.tm
     var isGameActive by mutableStateOf(false)
 
     private var words: List<List<String>> = emptyList()
-    private var teamsOrder = mutableListOf<Team>()
+    var teamsOrder = mutableListOf<Team>()
+    var preferences: SharedPreferences? = null
 
     var currentRound by mutableStateOf<Round?>(null)
         private set
+
+    fun init(context: Context) {
+        preferences = context.getSharedPreferences("game", Context.MODE_PRIVATE)
+    }
 
     fun start(words: List<List<String>>) {
         this.words = words
         if (!isGameActive) teamsOrder = teamManager.teams.toMutableList()
         currentRound = null
         isGameActive = true
+        save()
     }
 
     fun reset(words: List<List<String>>) {
@@ -32,6 +46,7 @@ class Game : ViewModel() { // ViewModel lets the game survive activity recreate
         }
         currentRound = null
         isGameActive = false
+        save()
     }
 
     fun getCurrentTeam(): Team = teamsOrder[0]
@@ -43,12 +58,14 @@ class Game : ViewModel() { // ViewModel lets the game survive activity recreate
             currentTeam = getCurrentTeam()
         )
         currentRound = round
+        save()
         return round
     }
 
     fun endRound() {
         currentRound?.commit()
         teamsOrder.add(teamsOrder.removeAt(0))
+        save()
     }
 
     fun gameOver(): Team? {
@@ -60,6 +77,7 @@ class Game : ViewModel() { // ViewModel lets the game survive activity recreate
         val max = points.max()
         if (max < settings.wordsWinCondition) return null
         if (points.count { it == max } > 1) return null
+        save()
         return teamsOrder[points.indexOf(max)]
     }
 
@@ -76,6 +94,7 @@ class Game : ViewModel() { // ViewModel lets the game survive activity recreate
             if (team == null) teamManager.removeTeam()
             else teamManager.removeTeam(team)
         }
+        save()
     }
 
     fun addTeam() {
@@ -88,5 +107,15 @@ class Game : ViewModel() { // ViewModel lets the game survive activity recreate
             newTeam.points = minPoints
             teamsOrder.add(teamsOrder.indexOfLast { it.roundNum == minRounds } + 1, newTeam)
         } else teamManager.addTeam()
+        save()
+    }
+
+    fun save() {
+        val g = this
+        preferences?.edit {
+            putString("teamManager", Json.encodeToString(SavedTeamManager.convertTo(teamManager)))
+            putString("gameSettings", Json.encodeToString(SavedGameSetting.convertTo(settings)))
+            putString("game", Json.encodeToString(SavedGame.convertTo(g)))
+        }
     }
 }

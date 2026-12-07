@@ -7,8 +7,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.painter.Painter
 import com.en1y.alias.data.TeamInfo.Companion.random
 
-class Team {
-    val info = random()
+class Team(
+    val info: TeamInfo = random()
+) {
     var points by mutableIntStateOf(0)
     var roundNum by mutableIntStateOf(0)
 

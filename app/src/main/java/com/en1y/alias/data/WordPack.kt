@@ -4,7 +4,9 @@ import android.content.res.Resources
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
 import com.en1y.alias.R
+import kotlinx.serialization.Serializable
 
+@Serializable
 enum class WordPack(private val titleId: Int, private val descriptionId: Int, private val wordsId: Int, private val formsId: Int) {
     Pack1(R.string.name1, R.string.description1, R.array.words1, R.array.forms1),
     Pack2(R.string.name2, R.string.description2, R.array.words2, R.array.forms2),

@@ -12,7 +12,6 @@ class TeamManager {
         addTeam(); addTeam()
     }
 
-
     fun removeTeam() {
         val s = teams.size
         if (s > 0) teams.removeAt(teams.lastIndex)
@@ -21,6 +20,13 @@ class TeamManager {
     fun removeTeam(team: Team) {
         if (team in teams) {
             teams.remove(team)
+        }
+    }
+
+    fun addTeam(t: Team) {
+        val s = teams.size
+        if (s < MaxTeamsSize) {
+            teams.add(t)
         }
     }
 

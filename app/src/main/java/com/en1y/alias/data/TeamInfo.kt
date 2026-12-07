@@ -5,7 +5,9 @@ import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import com.en1y.alias.R
+import kotlinx.serialization.Serializable
 
+@Serializable
 enum class TeamInfo(private val imageId: Int, private val titleId: Int) {
     Team0(R.drawable.team0, R.string.team0),
     Team1(R.drawable.team1, R.string.team1),

@@ -131,11 +131,42 @@ import kotlin.time.Duration.Companion.milliseconds
 import androidx.compose.ui.platform.LocalResources
 import com.en1y.alias.ui.theme.ScrollBarHandle
 import com.en1y.alias.ui.theme.scrollBar
+import kotlinx.serialization.json.Json
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import com.en1y.alias.data.saved.SavedGame
+import com.en1y.alias.data.saved.SavedGameSetting
+import com.en1y.alias.data.saved.SavedTeam
+import com.en1y.alias.data.saved.SavedTeamManager
 
 private var step by mutableIntStateOf(0)
 
 class GameActivity : AppCompatActivity() {
-    private val game: Game by viewModels()
+    private val game: Game by viewModels {
+        viewModelFactory {
+            initializer {
+                val prefs = getSharedPreferences("game", MODE_PRIVATE)
+                val saved = prefs.getString("game", null)
+                if (saved != null) {
+                    val tm = prefs.getString("teamManager", "")!!
+                    val gs = prefs.getString("gameSettings", "")!!
+                    val g = prefs.getString("game", "")!!
+                    if (tm.isEmpty() || gs.isEmpty() || g.isEmpty()) {
+                        Game().apply { settings.wordPacks += setOf(WordPack.Pack1, WordPack.Pack2) }
+                    }
+                    else {
+                        SavedGame.convertFrom(
+                            Json.decodeFromString<SavedGame>(g),
+                            SavedGameSetting.convertFrom(
+                                Json.decodeFromString<SavedGameSetting>(gs),
+                                SavedTeamManager.convertFrom(
+                                    Json.decodeFromString<SavedTeamManager>(tm))))
+                    }
+                }
+                else Game().apply { settings.wordPacks += setOf(WordPack.Pack1, WordPack.Pack2) }
+            }
+        }
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -145,8 +176,7 @@ class GameActivity : AppCompatActivity() {
         if (savedInstanceState == null) step = 0
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         enableEdgeToEdge()
-        game.settings.wordPacks += WordPack.Pack1
-        game.settings.wordPacks += WordPack.Pack2
+        game.init(this)
         setContent {
             var lastBackPress by remember { mutableLongStateOf(0L) }
             BackHandler {
@@ -771,7 +801,7 @@ fun WordPacksSettings(
                 }
             }
             AliasButton(
-                { step = 1 }, modifier = Modifier
+                { game.save(); step = 1 }, modifier = Modifier
                     .fillMaxWidth()
                     .padding(horizontal = 10.dp)
             ) {
