@@ -1345,6 +1345,7 @@ fun RoundScreen(
                         style = MaterialTheme.typography.titleMedium
                     )
                 val c = MaterialTheme.aliasColors
+                val n = round.counter + if (started) 1 else 0
                 Box(
                     Modifier
                         .weight(1f)
@@ -1360,7 +1361,7 @@ fun RoundScreen(
                             scaleX = 0.92f + 0.08f * abs(progress); scaleY = scaleX
                             translationY = 12.dp.toPx() * (1 - abs(progress))
                             alpha = appear.value
-                        }, if (started) shown(round.nextWord) else "", round.counter + 1)
+                        }, if (started) shown(round.nextWord) else "", n + 1)
                     }
                     WordCard(
                         Modifier
@@ -1382,7 +1383,7 @@ fun RoundScreen(
                                 alpha = 1f - ((drag.value.getDistance() - 1.5f * limit) / limit).coerceIn(0f, 1f)
                             },
                         if (started) shown(round.currentWord) else stringResource(R.string.word),
-                        round.counter,
+                        n,
                         lerp(
                             MaterialTheme.colorScheme.primaryContainer,
                             if (progress < 0) c.guessed else c.skipped,
