@@ -1,6 +1,6 @@
 import java.util.Properties
 
-val appVersion = "1.0.7"
+val appVersion = "1.1.0"
 
 plugins {
     alias(libs.plugins.android.application)
